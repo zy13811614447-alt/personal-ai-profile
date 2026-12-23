@@ -7,6 +7,7 @@
 | 文件 | 内容 |
 |---|---|
 | [research-topic.md](research-topic.md) | 研究选题、核心 RQ、五维框架、创新点 |
+| [indicators.md](indicators.md) | 完整 40 项指标清单（五维 × 三栏标准对照） |
 | [concepts.md](concepts.md) | 核心概念与关键术语 |
 | [methods.md](methods.md) | 研究方法与证据链 |
 | [thesis-status.md](thesis-status.md) | 论文进度、约束、章节骨架、时间线 |
